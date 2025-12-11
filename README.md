@@ -1,4 +1,4 @@
-# Fake News Detection Using Machine Learning
+# Fake News Detection
 
 **Author:** Joanne Wendoh
 **Student ID:** 677173
